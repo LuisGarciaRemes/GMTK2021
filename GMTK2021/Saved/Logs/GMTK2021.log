@@ -1160,3 +1160,88 @@ LogConfig: Setting CVar [[r.setres:1280x720]]
 [2021.06.12-20.38.24:694][ 59]LogContentValidation: Display: Validating Material /Game/Lalo_models/Eye_001.Eye_001
 [2021.06.12-20.38.24:694][ 59]LogContentValidation: Display: Validating Material /Game/Lalo_models/Iris_001.Iris_001
 [2021.06.12-20.38.24:694][ 59]LogContentValidation: Display: Validating StaticMesh /Game/Lalo_models/bezoshead_rough.bezoshead_rough
+[2021.06.12-20.39.56:216][837]LogActorFactory: Actor Factory created bezoshead_rough
+[2021.06.12-20.39.56:854][875]LogActorFactory: Actor Factory created bezoshead_rough
+[2021.06.12-20.40.15:021][945]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Cube21)
+[2021.06.12-20.40.15:556][975]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (bezoshead_rough)
+[2021.06.12-20.40.16:274][ 16]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (bezoshead_rough)
+[2021.06.12-20.40.16:720][ 40]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2021.06.12-20.40.16:743][ 40]LogSavePackage: Moving '../../../../../../Users/er369/Documents/GitHub/GMTK2021/GMTK2021/Saved/MainMapCA3998EF43E8FD3F7681B58E5F008C5D.tmp' to '../../../../../../Users/er369/Documents/GitHub/GMTK2021/GMTK2021/Content/TopDownBP/Maps/MainMap.umap'
+[2021.06.12-20.40.16:762][ 40]AssetCheck: New page: Asset Save: MainMap
+[2021.06.12-20.40.16:762][ 40]LogContentValidation: Display: Validating World /Game/TopDownBP/Maps/MainMap.MainMap
+[2021.06.12-20.40.18:029][116]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (bezoshead_rough)
+[2021.06.12-20.40.27:343][655]LogTemp: Repeating last play command: Selected Viewport
+[2021.06.12-20.40.27:350][655]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2021.06.12-20.40.27:350][655]PIE: New page: PIE session: MainMap (Jun 12, 2021, 12:40:27 PM)
+[2021.06.12-20.40.27:350][655]LogPlayLevel: Creating play world package: /Game/TopDownBP/Maps/UEDPIE_0_MainMap
+[2021.06.12-20.40.27:361][655]LogPlayLevel: PIE: StaticDuplicateObject took: (0.010232s)
+[2021.06.12-20.40.27:362][655]LogAIModule: Creating AISystem for world MainMap
+[2021.06.12-20.40.27:362][655]LogPlayLevel: PIE: World Init took: (0.001212s)
+[2021.06.12-20.40.27:362][655]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/TopDownBP/Maps/MainMap.MainMap to /Game/TopDownBP/Maps/UEDPIE_0_MainMap.MainMap (0.011577s)
+[2021.06.12-20.40.27:377][655]LogUObjectHash: Compacting FUObjectHashTables data took   2.22ms
+[2021.06.12-20.40.27:379][655]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2021.06.12-20.40.27:379][655]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2021.06.12-20.40.27:379][655]LogAudio: Display: AudioDevice MaxSources: 32
+[2021.06.12-20.40.27:380][655]LogAudio: Display: Using built-in audio occlusion.
+[2021.06.12-20.40.27:380][655]LogAudioMixer: Display: Initializing audio mixer.
+[2021.06.12-20.40.27:382][655]LogAudioMixer: Display: 0: FrontLeft
+[2021.06.12-20.40.27:382][655]LogAudioMixer: Display: 1: FrontRight
+[2021.06.12-20.40.27:390][655]LogAudioMixer: Display: Using Audio Device Speakers (USB-BH209A)
+[2021.06.12-20.40.27:390][655]LogAudioMixer: Display: Initializing Sound Submixes...
+[2021.06.12-20.40.27:390][655]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2021.06.12-20.40.27:390][655]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2021.06.12-20.40.27:391][655]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2021.06.12-20.40.27:391][655]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2021.06.12-20.40.27:391][655]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2021.06.12-20.40.27:416][655]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2021.06.12-20.40.27:416][655]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2021.06.12-20.40.27:416][655]LogInit: FAudioDevice initialized.
+[2021.06.12-20.40.27:416][655]LogAudio: Display: Audio Device (ID: 6) registered with world 'MainMap'.
+[2021.06.12-20.40.27:431][655]LogLoad: Game class is 'TopDownGameMode_C'
+[2021.06.12-20.40.27:434][655]LogWorld: Bringing World /Game/TopDownBP/Maps/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2021.06.12-16.40.27
+[2021.06.12-20.40.27:435][655]LogWorld: Bringing up level for play took: 0.002338
+[2021.06.12-20.40.27:435][655]LogOnline: OSS: Creating online subsystem instance for: :Context_9
+[2021.06.12-20.40.27:438][655]PIE: Server logged in
+[2021.06.12-20.40.27:439][655]PIE: Play in editor total start time 0.089 seconds.
+[2021.06.12-20.40.34:186][ 57]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2021.06.12-20.40.34:186][ 57]LogWorld: BeginTearingDown for /Game/TopDownBP/Maps/UEDPIE_0_MainMap
+[2021.06.12-20.40.34:186][ 57]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2021.06.12-20.40.34:186][ 57]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2021.06.12-20.40.34:196][ 57]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2021.06.12-20.40.34:212][ 57]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2021.06.12-20.40.34:224][ 57]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2021.06.12-20.40.34:225][ 57]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2021.06.12-20.40.34:226][ 57]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2021.06.12-20.40.34:251][ 57]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2021.06.12-20.40.34:289][ 58]LogPlayLevel: Display: Destroying online subsystem :Context_9
+[2021.06.12-20.40.44:314][657]LogUObjectHash: Compacting FUObjectHashTables data took   1.98ms
+[2021.06.12-20.40.46:689][657]LogSlate: Window 'Save Content' being destroyed
+[2021.06.12-20.40.46:732][657]LogUObjectHash: Compacting FUObjectHashTables data took   0.67ms
+[2021.06.12-20.40.46:752][657]LogSavePackage: Moving '../../../../../../Users/er369/Documents/GitHub/GMTK2021/GMTK2021/Saved/MainMap2DDD6E2349CBD7ED49592ABCEDBA0F4A.tmp' to '../../../../../../Users/er369/Documents/GitHub/GMTK2021/GMTK2021/Content/TopDownBP/Maps/MainMap.umap'
+[2021.06.12-20.40.46:759][657]LogFileHelpers: Saving map 'MainMap' took 0.039
+[2021.06.12-20.40.46:787][657]LogAssetEditorSubsystem: Opening Asset editor for World /Game/TopDownBP/Maps/MainMap.MainMap
+[2021.06.12-20.40.46:788][657]Cmd: MAP LOAD FILE="../../../../../../Users/er369/Documents/GitHub/GMTK2021/GMTK2021/Content/TopDownBP/Maps/MainMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2021.06.12-20.40.46:788][657]LightingResults: New page: Lighting Build
+[2021.06.12-20.40.46:789][657]LoadErrors: New page: Loading map: MainMap.umap
+[2021.06.12-20.40.46:790][657]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2021.06.12-20.40.46:791][657]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2021.06.12-20.40.46:791][657]MapCheck: New page: Map Check
+[2021.06.12-20.40.46:791][657]LightingResults: New page: Lighting Build
+[2021.06.12-20.40.46:802][657]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2021.06.12-20.40.46:806][657]LogUObjectHash: Compacting FUObjectHashTables data took   2.67ms
+[2021.06.12-20.40.46:817][657]LogAudio: Display: Audio Device (ID: 1) registered with world 'MainMap'.
+[2021.06.12-20.40.46:818][657]LogAIModule: Creating AISystem for world MainMap
+[2021.06.12-20.40.46:832][657]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2021.06.12-20.40.46:833][657]LogNavigationDataBuild: Display:    Building NavData:  Name Default class /Script/NavigationSystem.RecastNavMesh agent radius 35.0.
+[2021.06.12-20.40.46:849][657]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2021.06.12-20.40.46:855][657]Cmd: MAP CHECKDEP NOCLEARLOG
+[2021.06.12-20.40.46:855][657]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.159ms to complete.
+[2021.06.12-20.40.46:855][657]LogFileHelpers: Loading map 'MainMap' took 0.069
+[2021.06.12-20.40.46:873][657]AssetCheck: New page: Asset Save: MainMap
+[2021.06.12-20.40.46:873][657]LogContentValidation: Display: Validating World /Game/TopDownBP/Maps/MainMap.MainMap
