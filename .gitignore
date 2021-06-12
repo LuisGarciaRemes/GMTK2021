@@ -75,3 +75,6 @@ DerivedDataCache/*
 *.log
 *.json
 *.log
+*.bin
+*.ini
+*.log
