@@ -82,5 +82,7 @@ GMTK2021/Saved/Config/Windows/EditorPerProjectUserSettings.ini
 GMTK2021/Saved/AutoScreenshot.png
 GMTK2021/Saved/Logs/GMTK2021.log
 GMTK2021/Saved/AutoScreenshot.png
-/Intermediate
-/Saved
+# Explicitly ignore Asset Registry references and AutoSDK logs
+Intermediate/CachedAssetRegistry/
+Saved/Logs/AutoSDKInfo*.txt
+*.ref
