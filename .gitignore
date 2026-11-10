@@ -83,6 +83,6 @@ GMTK2021/Saved/AutoScreenshot.png
 GMTK2021/Saved/Logs/GMTK2021.log
 GMTK2021/Saved/AutoScreenshot.png
 # Explicitly ignore Asset Registry references and AutoSDK logs
-GMTK2021/Intermediate/
-GMTK2021/Saved/
+GMTK2021/Intermediate/*
+GMTK2021/Saved/*
 *.ref
